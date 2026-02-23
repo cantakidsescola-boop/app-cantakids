@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of Copy of Copy of Canta Kids - Violão Mágico",
+  "description": "O universo musical do Canta Kids! Aprenda violão brincando com vídeos, jogos e nosso Professor IA amiguinho.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
